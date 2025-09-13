@@ -33,7 +33,7 @@ export default function SplashScreen({ onGameSelect }: SplashScreenProps) {
         </div>
         
         <div className="footer-text">
-          <p>Created with 💜 for [Club Name] Interview</p>
+          <p>Created with by Ananya Bahl for GDSC!</p>
         </div>
       </div>
       
