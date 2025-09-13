@@ -24,16 +24,16 @@ export default function SplashScreen({ onGameSelect }: SplashScreenProps) {
             onClick={() => onGameSelect('tictactoe')}
           />
           <GameButton 
-            title="Game 2"
-            emoji="🎮"
-            description="Coming soon..."
+            title="Dino Run"
+            emoji="🦕"
+            description="Jump over cacti!"
             color="from-blue-400 to-cyan-500"
             onClick={() => onGameSelect('game2')}
           />
         </div>
         
         <div className="footer-text">
-          <p>Created with by Ananya Bahl for GDSC!</p>
+          <p>Created by Ananya Bahl for GDSC!</p>
         </div>
       </div>
       

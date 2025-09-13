@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import SplashScreen from './components/SplashScreen'
 import TicTacToe from './components/TicTacToe'
-import ComingSoon from './components/ComingSoon'
+import DinosaurGame from './components/DinosaurGame'
 
 export default function Home() {
   const [currentView, setCurrentView] = useState<'splash' | 'tictactoe' | 'game2'>('splash')
@@ -15,7 +15,7 @@ export default function Home() {
       case 'tictactoe':
         return <TicTacToe onBack={() => setCurrentView('splash')} />
       case 'game2':
-        return <ComingSoon onBack={() => setCurrentView('splash')} />
+        return <DinosaurGame onBack={() => setCurrentView('splash')} />
       default:
         return <SplashScreen onGameSelect={setCurrentView} />
     }
